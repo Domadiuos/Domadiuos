@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Domadiuos Hany — Software Development and Applied AI</title>
+<desc id="desc">A dark technical banner with a green accent, abstract connected nodes, and the message Understand, Analyze, Improve, Build.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101820"/><stop offset="1" stop-color="#1b2a34"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8e986" stop-opacity=".28"/><stop offset="1" stop-color="#b8e986" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d6e4e8" stroke-opacity=".055" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<circle cx="1000" cy="170" r="260" fill="url(#glow)"/>
+<g fill="none" stroke="#b8e986" stroke-opacity=".48" stroke-width="2">
+ <path d="M850 90L970 145L1080 75M970 145L1080 235L1140 160M970 145L900 270L1080 235"/>
+ <path d="M850 90L900 270M1080 75L1140 160"/>
+</g>
+<g fill="#b8e986">
+ <circle cx="850" cy="90" r="6"/><circle cx="970" cy="145" r="8"/><circle cx="1080" cy="75" r="5"/><circle cx="1080" cy="235" r="7"/><circle cx="1140" cy="160" r="5"/><circle cx="900" cy="270" r="5"/>
+</g>
+<rect x="70" y="64" width="5" height="232" rx="3" fill="#b8e986"/>
+<text x="105" y="125" fill="#b8e986" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="4">SOFTWARE TRACK · EGYPT</text>
+<text x="102" y="194" fill="#f3f6f4" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">DOMADUIOS HANY</text>
+<text x="105" y="236" fill="#d5e0e3" font-family="Arial, Helvetica, sans-serif" font-size="22">Software Development · Backend Engineering</text>
+<text x="105" y="270" fill="#d5e0e3" font-family="Arial, Helvetica, sans-serif" font-size="22">Applied AI · Workflow Automation</text>
+<text x="105" y="322" fill="#b8e986" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">UNDERSTAND  →  ANALYZE  →  IMPROVE  →  BUILD</text>
+</svg>
