@@ -12,7 +12,6 @@
 I’m a Software Track student at **EVA International Applied Technology School** in Egypt.
 I enjoy understanding real problems, designing practical systems, and building software that helps solve them.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-101820?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Domadiuos)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/domadiuos-h-504861313/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:domadiuoshany@gmail.com)
 
